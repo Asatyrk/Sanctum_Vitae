@@ -67,6 +67,7 @@ Particle shapes:
 To do:
 - Change layout of stories and short reads (cover image left)
 - Fix mortal concepts and monstrous compendium (make sure the things wrap correctly)
+- Fix character profile so blank profiles act neater (page opens, style needs improvement, need to hide boxes)
 - Make bases for all profiles
 - Code: 
     - main page
