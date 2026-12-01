@@ -10,9 +10,9 @@
     "path": "characters/test_friend.json"
   },
   {
-    "name": "Kevin",
+    "name": "Base",
     "headshot": "https://f2.toyhou.se/file/f2-toyhou-se/characters/25942119?1720701138",
-    "path": "characters/test.json"
+    "path": "characters/base.json"
   },
   {
     "name": "Test",

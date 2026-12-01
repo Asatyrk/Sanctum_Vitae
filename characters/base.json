@@ -1,0 +1,251 @@
+{
+  "name": "Test",
+  "full_name": "Test Character",
+
+  "aliases": [""],
+  "age": "",
+  "species": "",
+  "elements": [""],
+  "ethnicity": "",
+  "occupation": [""],
+  "profile_notes": [
+    ""
+  ],
+
+  "identity": {
+    "gender_identity": "",
+    "pronouns": [""],
+    "orientation": ""
+  },
+
+  "status": {
+    "relationship_status": "",
+    "life_status": ""
+  },
+
+  "dates": {
+    "birthday": "",
+    "zodiac": ""
+  },
+
+  "psychology": {
+    "mbti": "",
+    "temperament": "",
+    "confidence": "",
+    "self_worth": "",
+    "philosophy": "",
+    "sense_of_humor": "",
+    "clothing_style": ""
+  },
+
+  "voice": "",
+
+  "appearance": {
+    "height": "",
+    "build": "",
+    "eye_colour": "",
+    "hair_colour": "",
+    "design_notes": [
+    ""
+  ]},
+
+  "personality": {
+    "likes": [
+    ""
+    ],
+    "dislikes": [
+    ""
+    ],
+    "strengths": [""],
+    "weaknesses": [""],
+    "interests": [""],
+    "hobbies": [""],
+    "values": [""],
+    "goals": [""],
+    "notes": [
+    ""
+    ]
+  },
+
+  "lifestyle": {
+    "social_status": "",
+    "financial_status": "",
+    "communication_style": "",
+    "sleep_style": "",
+    "work_ethic": "",
+    "conflict_resolution": ""
+  },
+
+  "health": {
+    "mental_health": "",
+    "physical_health": "",
+    "activity_level": "",
+    "hygiene": "",
+    "crisis_reaction": "",
+    "notes": [
+    ""
+    ]
+  },
+
+  "background": {
+    "religion": "",
+    "education": "",
+    "languages_spoken": [""],
+    "family_background": "",
+    "birthplace": "",
+    "current_location": "",
+    "notes": [
+    ""
+    ]
+  },
+
+  "favourites": {
+    "colours": [""],
+    "medias": [""],
+    "songs": [""],
+    "foods": [""],
+    "animals": [""],
+    "items": [""]
+  },
+
+  "partners": [
+    {
+      "file": "",
+      "relationship": "",
+      "status": "",
+      "dynamic": "",
+      "since": "",
+      "notes": [
+    ""
+  ]}
+  ],
+
+  "relationships": [
+    {
+      "file": "",
+      "type": ""
+    }
+  ],
+
+  "pets": [
+    {
+      "file": "",
+      "notes": [
+    ""
+    ]}
+  ],
+
+  "stories": [
+    {
+      "file": ""
+    }
+  ],
+  "factions": [
+    {
+      "file": ""
+    }
+  ],
+
+  "palette": {
+    "skin": [""],
+    "hair": [""],
+    "eyes": [""],
+    "other": [
+      {
+        "label": "",
+        "colour": [""]
+      }
+    ]
+  },
+
+  "backstory": [
+    ""
+  ],
+
+  "trivia": [
+    ""
+  ],
+
+  "links": {
+    "toyhouse": "",
+    "gallery": "",
+    "pinterest": "",
+    "spotify": "",
+    "related character(s)": [
+      ""
+    ],
+    "AU(s)": [
+      {
+        "label": "",
+        "url": ""
+      }
+    ],
+    "other": [
+      {
+        "label": "",
+        "url": ""
+      }
+    ]
+  },
+
+  "avatar": "",
+  "banner": "",
+  "fullbody": "",
+  "decorImage": "",
+  "IDImage": "",
+
+  "colors": {
+  "primary": "",
+  "secondary": "",
+  "accent": "",
+  "bg_1": "",
+  "bg_2": "",
+  "page_bg": "",
+  "background_gradient": "",
+
+  "text_gradient": [
+    "",
+    "",
+    ""
+  ],
+
+  "page_bg_gradient": [
+    "",
+    "",
+    ""
+  ]
+  },
+
+"characterBackground": {
+  "particle_color": "",
+  "particle_colors": [
+    "",
+    "",
+    ""
+  ],
+  "particle_shape": "square",
+  "particle_count": 30,
+  "particle_opacity": 0.2,
+  "particle_blur": 0,
+  "particle_random_size": true
+  },
+
+  "tags": {
+    "Species (Class)": ["Humanoid"],
+    "Species (Specific)": ["Human"],
+    "Gender": ["Nonbinary"],
+    "Romantic Orientation": ["Aromantic"],
+    "Sexual Orientation": ["Asexual"],
+    "Other Identities": ["Crossdresser"],
+    "Relationship Status": ["Single"],
+    "Age": ["Adult (18+)"],
+    "Family": [],
+    "Location (Basic)": ["Main World"],
+    "Location (General)": ["Crowler"],
+    "Location (Specific)": [],
+    "Element": ["Mortalis (Normal)"],
+    "Godhood": ["Semigod"],
+    "Stories": [],
+    "Special": []
+  }
+}
